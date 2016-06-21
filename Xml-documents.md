@@ -2,7 +2,7 @@ The xml documents available at api.geokretymap.org are available in multiple kin
 
 # Basic informations
 
-* https://api.geokretymap.org/gk/{$gkid}
+* https://api.geokretymap.org/gk/57383
 
 ## Example output:
 ```
@@ -15,7 +15,7 @@ The xml documents available at api.geokretymap.org are available in multiple kin
 
 # Full informations
 
-* https://api.geokretymap.org/gk/{$gkid}/details
+* https://api.geokretymap.org/gk/32841/details
 
 ## Example output:
 ```
