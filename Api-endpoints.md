@@ -1,38 +1,18 @@
-Basic by gkid
-* https://api.geokretymap.org/gk/{$gkid}
+| Endpoint | Description | Access | Example |
+| --- | --- | --- | --- |
+| /gk/{$gkid} | Basic by gkid | public | https://api.geokretymap.org/gk/46464 |
+| /gk/{$gkid}/details | Full by gkid | public | https://api.geokretymap.org/gk/46464/details |
+| /wpt/{$wpt} | Basic by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK |
+| /wpt/{$wpt}/details | Full by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK/details |
+| /gkwpt/{$gkid}/{$wpt} | Basic by gkid **or** waypoint | public | https://api.geokretymap.org/gkwpt/46464/GC5BRQK |
+| /gkwpt/{$gkid}/{$wpt}/details | Full by gkid **or** waypoint | public | https://api.geokretymap.org/gkwpt/46464/GC5BRQK/details |
+| /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
+| /gk/{$gkid}/details/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/details/dirty |
+| /fetch | Fetch updated GK from geokrety.org (limit 10 days) | private | https://api.geokretymap.org/fetch |
+| /fetch/details | Fetch updated GK details from geokrety.org | private | https://api.geokretymap.org/fetch/details |
+| /merge | Merge updated GK from pending to prod. Also export as a single file the detailed view. | private | https://api.geokretymap.org/merge |
+| /merge/details | Merge updated GK details from pending to prod. Also export as a single file the detailed view. | private | https://api.geokretymap.org/merge/details |
+| /export2.php?gkid={$gkid} | Alias for Basic by gkid. (deprecated) | public | https://api.geokretymap.org/export2.php?gkid=46464 |
+| /export-details.php?gkid={$gkid} | Alias for Full by gkid. (deprecated) | public | https://api.geokretymap.org/export-details.php?gkid=46464 |
 
-Full by gkid
-* https://api.geokretymap.org/gk/{$gkid}/details
 
-Basic by waypoint
-* https://api.geokretymap.org/wpt/{$wpt}
-
-Full by waypoint
-* https://api.geokretymap.org/wpt/{$wpt}/details
-
-Basic by gkid **or** waypoint
-* https://api.geokretymap.org/gkwpt/{$gkid}/{$wpt}
-
-Full by gkid **or** waypoint
-* https://api.geokretymap.org/gkwpt/{$gkid}/{$wpt}/details
-
-Refresh Basic by gkid
-* https://api.geokretymap.org/gk/{$gkid}/dirty
-
-Refresh Full by gkid
-* https://api.geokretymap.org/gk/{$gkid}/details/dirty
-
-Update from export2 upstream datasource. Last update date is saved in xml. If none found use max (~10days).
-* https://api.geokretymap.org/update/gk
-
-Update from export upstream datasource. Last update date is saved in xml. If none found use max (~10days).
-* https://api.geokretymap.org/update/gk/details
-
-Update from export2 upstream datasource since manual "modifiedsince".
-* https://api.geokretymap.org/update/gk/<modifiedsince>
-
-Alias for Basic by gkid
-* https://api.geokretymap.org/export2.php?gkid={$gkid} (deprecated)
-
-Alias for Full by gkid
-* https://api.geokretymap.org/export-details.php?gkid={$gkid} (deprecated)
