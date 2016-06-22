@@ -75,14 +75,27 @@ _The most effective method of synchronization in term of data completeness seems
 
 # Synchronization strategy
 
-1. Get last update date from `pending-geokrety` or 10 days
-1. Poll @5min geokrety.org/export2.php?modifiedsince={lastupdate} ; save in `pending-geokrety`
- 1. Get @1min a chunk of pending gk
+## Master
+1. Get last update date from `geokrety-details` or 10 days
+1. Poll @5min geokrety.org/export2.php?modifiedsince={lastupdate}
+ 1. Save in `pending-geokrety`
+1. Get @1min a chunk of pending gk
  1. Crawl each page at geokrety.org?konkret={gkid} + gpx.xml
  1. Merge data
- 1. Save in `pending-geokrety-details`
  1. Save as individual files /export/{gkid}.xml
+ 1. Add `date` and `ownername` to the current gk from `pending-geokrety`
 1. Merge `pending-geokrety-details` into `geokrety-details`
+ 1. Save in `geokrety-details`
 1. Merge `pending-geokrety` into `geokrety`
+ 1. Save in `geokrety`
 
 
+## Slave
+1. Get last update date from `geokrety-details` or ??? days
+1. Poll @5min api.geokretymap.org/gk/details/${lastupdate}
+ 1. Save in `pending-geokrety-details`
+ 1. Convert to simple format and save in `pending-geokrety`
+1. Merge `pending-geokrety-details` into `geokrety-details`
+ 1. Save in `geokrety-details`
+1. Merge `pending-geokrety` into `geokrety`
+ 1. Save in `geokrety`
