@@ -11,6 +11,7 @@
 | /nr2id/{$nr} | Get only the corresponding {$gkid} ; not the full .xml | public | https://api.geokretymap.org/gkwpt/46464/nr2id/THESECRET |
 | /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
 | /gk/{$gkid}/details/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/details/dirty |
+| /gk/details/{$modifiedsince} | Get geokrety details which where updated since {$modifiedsince}. Consumed by `/fetch/master` | public | https://api.geokretymap.org/gk/details/2016-06-23 |
 | /stats | Stats about the replication process | public | https://api.geokretymap.org/stats |
 | /fetch | Fetch updated GK from geokrety.org (limit 10 days) | private | https://api.geokretymap.org/fetch |
 | /fetch/details | Fetch updated GK details from geokrety.org | private | https://api.geokretymap.org/fetch/details |
