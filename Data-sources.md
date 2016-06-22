@@ -74,27 +74,15 @@ _The most effective method of synchronization in term of data completeness seems
 
 
 # Synchronization strategy
-## Basic
 
-1. Regularly download from `export2.php` (check minimum interval, with internal timestamp)
-1. Insert current date into new nodes
-1. Insert or Replace node in `basic` database
-1. _Push_ found `gkid` in `pending` database
-1. Save current timestamp into `basic` database
-
-## Full
-2. Regularly _pop_ (as read) a `gkid` from `pending` database (check minimum interval, with internal timestamp)
-2. Load geokrety from `full` database
-2. Crawl geokrety page
-2. If last move is NOT in crawled page
-2. Crawl next page (loop to 3)
-2. Merge existing moves into crawled geokret
-2. Load .csv move file
-2. Merge .csv move coordinates into crawled geokret
-2. Insert or Replace node in `full` database
-2. Update current date into `basic` database
-2. Update missing into `basic` database
-2. Save current timestamp into `pending` database
-2. Remove `gkid` from `pending` database
+1. Get last update date from `pending-geokrety` or 10 days
+1. Poll @5min geokrety.org/export2.php?modifiedsince={lastupdate} ; save in `pending-geokrety`
+ 1. Get @1min a chunk of pending gk
+ 1. Crawl each page at geokrety.org?konkret={gkid} + gpx.xml
+ 1. Merge data
+ 1. Save in `pending-geokrety-details`
+ 1. Save as individual files /export/{gkid}.xml
+1. Merge `pending-geokrety-details` into `geokrety-details`
+1. Merge `pending-geokrety` into `geokrety`
 
 
