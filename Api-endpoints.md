@@ -14,5 +14,7 @@
 | /merge/details | Merge updated GK details from pending to prod. Also export as a single file the detailed view. | private | https://api.geokretymap.org/merge/details |
 | /export2.php?gkid={$gkid} | Alias for Basic by gkid. (deprecated) | public | https://api.geokretymap.org/export2.php?gkid=46464 |
 | /export-details.php?gkid={$gkid} | Alias for Full by gkid. (deprecated) | public | https://api.geokretymap.org/export-details.php?gkid=46464 |
+| /optimize | Optimize / compress the `geokrety` database | private | https://api.geokretymap.org/optimize |
+| /optimize/details | Optimize / compress the `geokrety-details` database | private | https://api.geokretymap.org/optimize/details |
 
 
