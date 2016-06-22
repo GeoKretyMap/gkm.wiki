@@ -2,7 +2,7 @@ The xml documents available at api.geokretymap.org are available in multiple kin
 
 # Basic informations
 
-* https://api.gkm.kumy.org/gk/46464
+* https://api.geokretymap.org/gk/46464
 
 ## Example output:
 ```
