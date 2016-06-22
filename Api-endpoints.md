@@ -1,20 +1,30 @@
 | Endpoint | Description | Access | Example |
 | --- | --- | --- | --- |
+| /{$gk} | Redirect to the geokrety page at geokrety.org | public | https://api.geokretymap.org/GKB580 |
+| /{$gkid} | Redirect to the geokrety page at geokrety.org | public | https://api.geokretymap.org/46464 |
+| /gkimage/{$imagename} | Proxy and cache image from geokrety.org | public | https://api.geokretymap.org/gkimage/14097735378mgfc.png |
 | /gk/{$gkid} | Basic by gkid | public | https://api.geokretymap.org/gk/46464 |
 | /gk/{$gkid}/details | Full by gkid | public | https://api.geokretymap.org/gk/46464/details |
 | /wpt/{$wpt} | Basic by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK |
 | /wpt/{$wpt}/details | Full by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK/details |
-| /gkwpt/{$gkid}/{$wpt} | Basic by gkid **or** waypoint | public | https://api.geokretymap.org/gkwpt/46464/GC5BRQK |
-| /gkwpt/{$gkid}/{$wpt}/details | Full by gkid **or** waypoint | public | https://api.geokretymap.org/gkwpt/46464/GC5BRQK/details |
+| /nr/{$nr} | Basic **by `Secret Code`** | public | https://api.geokretymap.org/nr/THESECRET |
+| /nr2id/{$nr} | Get only the corresponding {$gkid} ; not the full .xml | public | https://api.geokretymap.org/gkwpt/46464/nr2id/THESECRET |
 | /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
 | /gk/{$gkid}/details/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/details/dirty |
+| /stats | Stats about the replication process | public | https://api.geokretymap.org/stats |
 | /fetch | Fetch updated GK from geokrety.org (limit 10 days) | private | https://api.geokretymap.org/fetch |
 | /fetch/details | Fetch updated GK details from geokrety.org | private | https://api.geokretymap.org/fetch/details |
+| /fetch/master | Fetch updated GK details from a master node. Defaults to `api.geokrety.org` | private | https://api.geokretymap.org/fetch/master |
 | /merge | Merge updated GK from pending to prod. Also export as a single file the detailed view. | private | https://api.geokretymap.org/merge |
 | /merge/details | Merge updated GK details from pending to prod. Also export as a single file the detailed view. | private | https://api.geokretymap.org/merge/details |
-| /export2.php?gkid={$gkid} | Alias for Basic by gkid. (deprecated) | public | https://api.geokretymap.org/export2.php?gkid=46464 |
-| /export-details.php?gkid={$gkid} | Alias for Full by gkid. (deprecated) | public | https://api.geokretymap.org/export-details.php?gkid=46464 |
 | /optimize | Optimize / compress the `geokrety` database | private | https://api.geokretymap.org/optimize |
 | /optimize/details | Optimize / compress the `geokrety-details` database | private | https://api.geokretymap.org/optimize/details |
+| /backup | Backup the `geokrety` database | private | https://api.geokretymap.org/backup |
+| /backup/details | Backup the `geokrety-details` database | private | https://api.geokretymap.org/backup/details |
+| /export | Export the `geokrety` database as an xml file. Consumed by `/fetch/master` | private | https://api.geokretymap.org/export |
+| /export/details | Export the `geokrety-details` database as an xml file. Consumed by `/fetch/master` | private | https://api.geokretymap.org/export/details |
+| /export2.php?gkid={$gkid} | Alias for Basic by gkid. (deprecated) | public | https://api.geokretymap.org/export2.php?gkid=46464 |
+| /export-details.php?gkid={$gkid} | Alias for Full by gkid. (deprecated) | public | https://api.geokretymap.org/export-details.php?gkid=46464 |
+| /nr2id.php?nr={$nr} | Alias for Basic **by `Secret Code`**. (deprecated) | public | https://api.geokretymap.org/export-details.php?nr2id.php?nr=THESECRET |
 
 
