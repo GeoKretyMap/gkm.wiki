@@ -24,6 +24,7 @@
 | /backup/details | Backup the `geokrety-details` database | private | https://api.geokretymap.org/backup/details |
 | /export | Export the `geokrety` database as an xml file. Consumed by `/fetch/master` | private | https://api.geokretymap.org/export |
 | /export/details | Export the `geokrety-details` database as an xml file. Consumed by `/fetch/master` | private | https://api.geokretymap.org/export/details |
+| /graphs/ | Update graphs on the `geokrety` database | private | https://api.geokretymap.org/graphs/ |
 | /export2.php?gkid={$gkid} | Alias for Basic by gkid. (deprecated) | public | https://api.geokretymap.org/export2.php?gkid=46464 |
 | /export-details.php?gkid={$gkid} | Alias for Full by gkid. (deprecated) | public | https://api.geokretymap.org/export-details.php?gkid=46464 |
 | /nr2id.php?nr={$nr} | Alias for Basic **by `Secret Code`**. (deprecated) | public | https://api.geokretymap.org/export-details.php?nr2id.php?nr=THESECRET |
