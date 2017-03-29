@@ -7,6 +7,7 @@
 | /gk/{$gkid}/details | Full by gkid | public | https://api.geokretymap.org/gk/46464/details |
 | /wpt/{$wpt} | Basic by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK |
 | /wpt/{$wpt}/details | Full by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK/details |
+| /username/{$username} | Basic by username | public | https://api.geokretymap.org/username/kumy |
 | /nr/{$nr} | Basic **by `Secret Code`** | public | https://api.geokretymap.org/nr/THESECRET |
 | /nr2id/{$nr} | Get only the corresponding {$gkid} ; not the full .xml | public | https://api.geokretymap.org/gkwpt/46464/nr2id/THESECRET |
 | /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
