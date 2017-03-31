@@ -4,10 +4,12 @@
 | /{$gkid} | Redirect to the geokrety page at geokrety.org | public | https://api.geokretymap.org/46464 |
 | /gkimage/{$imagename} | Proxy and cache image from geokrety.org | public | https://api.geokretymap.org/gkimage/14097735378mgfc.png |
 | /gk/{$gkid} | Basic by gkid | public | https://api.geokretymap.org/gk/46464 |
+| /gk/{$gkid}/avatar | GeoKret Avatar including picture | public | https://api.geokretymap.org/gk/46464/avatar |
 | /gk/{$gkid}/details | Full by gkid | public | https://api.geokretymap.org/gk/46464/details |
 | /wpt/{$wpt} | Basic by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK |
 | /wpt/{$wpt}/details | Full by waypoint | public | https://api.geokretymap.org/wpt/GC5BRQK/details |
 | /ownername/{$ownername} | Basic by ownername | public | https://api.geokretymap.org/ownername/kumy |
+| /ownername/{$ownername}/avatar | Users all GK moves | public | https://api.geokretymap.org/ownername/kumy/avatar |
 | /nr/{$nr} | Basic **by `Secret Code`** | public | https://api.geokretymap.org/nr/THESECRET |
 | /nr2id/{$nr} | Get only the corresponding {$gkid} ; not the full .xml | public | https://api.geokretymap.org/gkwpt/46464/nr2id/THESECRET |
 | /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
