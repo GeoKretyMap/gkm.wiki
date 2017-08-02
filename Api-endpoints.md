@@ -15,6 +15,7 @@
 | /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
 | /gk/{$gkid}/details/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/details/dirty |
 | /gk/details/{$modifiedsince} | Get geokrety details which where updated since {$modifiedsince}. Consumed by `/fetch/master` | public | https://api.geokretymap.org/gk/details/2016-06-23 |
+| /geojson?latTL=<top-left-lat>&lonTL=<top-left-lon>&latBR=<bottom-right-lat>&lonBR=<bottom-right-lon>[&limit=<limit>][&dayFrom=<days-from-today][&daysTo=<days-from-today>][&newer=1][&older=1][&ghosts=1][&ownername=<ownername>][&missing=1][&details=1] | Get geokrety positions as Geojson | public | https://api.geokretymap.org/geojson?latTL=89.456&lonTL=508.359&latBR=-80.058&lonBR=-553.359&limit=100&daysFrom=0&daysTo=-1&ownername=kumy |
 | /stats | Stats about the replication process | public | https://api.geokretymap.org/stats |
 | /fetch | Fetch updated GK from geokrety.org (limit 10 days) | private | https://api.geokretymap.org/fetch |
 | /fetch/details | Fetch updated GK details from geokrety.org | private | https://api.geokretymap.org/fetch/details |
