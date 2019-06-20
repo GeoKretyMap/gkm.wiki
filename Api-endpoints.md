@@ -11,7 +11,7 @@
 | /ownername/{$ownername} | Basic by ownername | public | https://api.geokretymap.org/ownername/kumy |
 | /ownername/{$ownername}/avatar | Users all GK moves | public | https://api.geokretymap.org/ownername/kumy/avatar |
 | /nr/{$nr} | Basic **by `Secret Code`** | public | https://api.geokretymap.org/nr/THESECRET |
-| /nr2id/{$nr} | Get only the corresponding {$gkid} ; not the full .xml | public | https://api.geokretymap.org/gkwpt/46464/nr2id/THESECRET |
+| /nr2id/{$nr} | Get only the corresponding {$gkid} ; not the full .xml | public | https://api.geokretymap.org/nr2id/THESECRET |
 | /gk/{$gkid}/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/dirty |
 | /gk/{$gkid}/details/dirty | Refresh by gkid | public | https://api.geokretymap.org/gk/46464/details/dirty |
 | /gk/details/{$modifiedsince} | Get geokrety details which where updated since {$modifiedsince}. Consumed by `/fetch/master` | public | https://api.geokretymap.org/gk/details/2016-06-23 |
